@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050916">
+<meta name="description" content="Ayaz Khan — Cybersecurity student, aspiring developer, and technology enthusiast.">
+<title>Ayaz Khan | Cybersecurity Student</title>
+<style>
+:root{--bg:#050916;--panel:#0a1428;--panel2:#0c1a33;--line:rgba(111,165,255,.18);--blue:#3988ff;--blue2:#79b7ff;--text:#f4f7ff;--muted:#a5b1c7;--green:#55e6ad}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 80% 10%,#102653 0,transparent 35%),radial-gradient(ellipse at 5% 45%,#0a1b38 0,transparent 35%),var(--bg);color:var(--text);line-height:1.7}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(5,9,22,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;font-size:1.3rem;font-weight:800;letter-spacing:-.5px}
+.logo{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#2675ef,#59b3ff);color:#031027;font-size:.9rem;box-shadow:0 0 28px #2675ef55}
+.brand span:last-child b{color:var(--blue2)}
+.links{display:flex;gap:25px;color:#c4cee0;font-size:.9rem}
+.links a:hover{color:var(--blue2)}
+.menu{display:none;background:transparent;color:white;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:1.2rem}
+.hero{padding:76px 0 90px}
+.hero-card{border:1px solid var(--line);border-radius:30px;padding:clamp(28px,6vw,72px);background:linear-gradient(145deg,rgba(11,24,48,.9),rgba(5,10,24,.88));box-shadow:0 25px 90px #0005;position:relative;overflow:hidden}
+.hero-card:after{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:#1769ed20;filter:blur(60px);right:-100px;top:20px;pointer-events:none}
+.profile{display:flex;align-items:center;gap:22px;position:relative;z-index:1;margin-bottom:36px}
+.avatar{width:104px;height:104px;border-radius:50%;display:grid;place-items:center;font-size:2rem;font-weight:900;color:#dcecff;background:linear-gradient(145deg,#143e7d,#07152d);border:4px solid #66aaff;box-shadow:0 0 0 8px #3988ff20,0 0 35px #3988ff55}
+.role{color:var(--blue2);letter-spacing:3px;font-size:.88rem;font-weight:700}
+.avail{color:var(--green);font-size:.78rem;letter-spacing:2px;font-weight:700;margin-bottom:22px}
+.avail:before{content:"";display:inline-block;width:9px;height:9px;background:var(--green);border-radius:50%;margin-right:11px;box-shadow:0 0 14px var(--green)}
+.hello{font-size:1.2rem;color:var(--muted)}
+h1{font-size:clamp(3.3rem,9vw,6.7rem);line-height:1.04;letter-spacing:-5px;margin:4px 0 18px}
+.grad{background:linear-gradient(90deg,#fff 10%,#6eb3ff 80%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.typed{font-size:clamp(1.15rem,3vw,1.7rem);font-weight:750;margin-bottom:18px}
+.typed span{color:var(--blue2)}
+.intro{max-width:690px;color:var(--muted);font-size:1.08rem;margin-bottom:30px}
+.actions{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 23px;border-radius:12px;font-weight:750;border:1px solid var(--line);transition:.25s}
+.btn.primary{background:linear-gradient(100deg,#1769e8,#398eff);border:0;box-shadow:0 10px 30px #1769e844}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.12)}
+.btn.secondary{background:#ffffff08}
+.scroll{margin-top:48px;color:#71829e;letter-spacing:4px;font-size:.72rem}
+section{padding:76px 0;scroll-margin-top:75px}
+.kicker{color:var(--blue2);font-size:.78rem;letter-spacing:3px;font-weight:800;margin-bottom:15px}
+h2{font-size:clamp(2.4rem,6vw,4.2rem);letter-spacing:-2px;line-height:1.12;margin-bottom:22px}
+h2 span{color:var(--blue2)}
+.lead{font-size:1.08rem;color:var(--muted);max-width:720px;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:linear-gradient(145deg,#0c1a33dd,#081226dd);border:1px solid var(--line);border-radius:20px;padding:27px;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:#438fff77;box-shadow:0 18px 45px #0004}
+.card-icon{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:#1b5fc52b;color:#82bdff;font-size:1.35rem;margin-bottom:18px}
+h3{font-size:1.25rem;margin-bottom:10px}
+.card p{color:var(--muted)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.tag{border:1px solid var(--line);background:#ffffff07;color:#b9c9e2;padding:5px 11px;border-radius:30px;font-size:.78rem}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.skill{padding:20px;border:1px solid var(--line);background:#0b1730b8;border-radius:15px}
+.skill strong{display:block;margin-bottom:5px}
+.skill small{color:var(--muted)}
+.project-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:15px}
+.status{font-size:.7rem;letter-spacing:1px;color:#9bc6ff;border:1px solid #3988ff55;padding:5px 9px;border-radius:20px}
+.timeline{border-left:1px solid #367eea66;margin-left:8px;padding-left:27px;display:grid;gap:22px}
+.step{position:relative}
+.step:before{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:#5ca5ff;left:-33px;top:9px;box-shadow:0 0 15px #3988ff}
+.step p{color:var(--muted);margin-top:5px}
+.contact{background:linear-gradient(135deg,#102958,#09162e);border:1px solid #478eff44;border-radius:24px;padding:clamp(28px,5vw,52px)}
+.contact-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer{padding:30px 0;border-top:1px solid var(--line);color:#7f8da5;text-align:center;font-size:.85rem}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.reveal.show{opacity:1;transform:none}
+@media(max-width:720px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#071126;padding:20px 25px;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.hero{padding:34px 0 55px}.hero-card{border-radius:22px}.profile{gap:16px}.avatar{width:78px;height:78px;font-size:1.5rem}h1{letter-spacing:-3px}.grid,.skills{grid-template-columns:1fr}section{padding:55px 0}.scroll{margin-top:34px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home"><span class="logo">AK</span><span>Ayaz <b>Khan.</b></span></a>
+  <nav class="links" id="links"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav>
+  <button class="menu" id="menu" aria-label="Toggle menu">☰</button>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-card">
+  <div class="profile"><div class="avatar">AK</div><div><div style="font-size:1.45rem;font-weight:800">Ayaz Khan</div><div class="role">INFORMATION TECHNOLOGY STUDENT · 5TH SEMESTER</div></div></div>
+  <div class="avail">LEARNING • BUILDING • EXPLORING</div>
+  <div class="hello">Hello, I'm</div><h1><span class="grad">Ayaz Khan.</span></h1>
+  <div class="typed">Aspiring <span id="typed">Cybersecurity Professional</span><span style="color:#6eb3ff">|</span></div>
+  <p class="intro">I'm a technology enthusiast and cybersecurity student passionate about understanding how systems work, exploring networks, learning Linux, and building useful digital projects. I'm focused on learning by doing—one project at a time.</p>
+  <div class="actions"><a class="btn primary" href="#projects">Explore my projects ↗</a><a class="btn secondary" href="#contact">Get in touch</a><a class="btn secondary" href="Ayaz-Khan-CV.pdf" download>Download my CV ↓</a></div>
+  <div class="scroll">SCROLL TO DISCOVER ↓</div>
+</div></div></section>
+
+<section id="about"><div class="wrap reveal">
+  <div class="kicker">01 / ABOUT ME</div><h2>Curiosity today.<br><span>Skills for tomorrow.</span></h2>
+  <p class="lead">I'm an Information Technology student currently in my 5th semester, building my foundation in cybersecurity and software development. Outside technology, I enjoy cricket and following the game.</p>
+  <div class="grid">
+    <article class="card"><div class="card-icon">⌘</div><h3>My focus</h3><p>Learning networking, Linux, security fundamentals, and how to identify and understand common digital threats in safe lab environments.</p></article>
+    <article class="card"><div class="card-icon">🎓</div><h3>Education</h3><p>Information Technology student · 5th Semester</p><div class="tags"><span class="tag">Information Technology</span><span class="tag">5th Semester</span></div></article>
+    <article class="card"><div class="card-icon">🏏</div><h3>My interests</h3><p>Cricket is one of my favourite interests. I enjoy the game, its strategy, teamwork, and competitive spirit.</p><div class="tags"><span class="tag">Cricket</span><span class="tag">Technology</span></div></article>
+    <article class="card"><div class="card-icon">✦</div><h3>My approach</h3><p>Learn the concept, practise it in a controlled environment, document what I discover, and keep improving through hands-on projects.</p></article>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap reveal">
+  <div class="kicker">02 / SKILLS & INTERESTS</div><h2>What I'm <span>learning.</span></h2>
+  <p class="lead">My current learning areas. This section reflects a developing skill set—not professional certifications or expert-level claims.</p>
+  <div class="skills">
+    <div class="skill"><strong>🌐 Networking</strong><small>Network fundamentals, IP addressing, protocols</small></div>
+    <div class="skill"><strong>🐧 Linux</strong><small>Linux commands, terminal, system basics</small></div>
+    <div class="skill"><strong>🛡️ Cybersecurity</strong><small>Security concepts, safe lab practice, awareness</small></div>
+    <div class="skill"><strong>🔎 Security Tools</strong><small>Learning Nmap and Wireshark fundamentals</small></div>
+    <div class="skill"><strong>💻 Programming</strong><small>Python and beginner coding projects</small></div>
+    <div class="skill"><strong>📱 App Development</strong><small>Exploring Android development with Kotlin</small></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap reveal">
+  <div class="kicker">03 / SELECTED PROJECTS</div><h2>Ideas into <span>projects.</span></h2>
+  <p class="lead">A selection of personal learning projects and concepts I'm exploring.</p>
+  <div class="grid">
+    <article class="card"><div class="project-top"><div class="card-icon">📡</div><span class="status">IN DEVELOPMENT</span></div><h3>Zayrik — Offline Messenger</h3><p>An Android app concept for nearby, internet-free messaging using Bluetooth. Exploring peer-to-peer communication and reliable message transfer.</p><div class="tags"><span class="tag">Android</span><span class="tag">Kotlin</span><span class="tag">Bluetooth</span></div></article>
+    <article class="card"><div class="project-top"><div class="card-icon">👻</div><span class="status">APP CONCEPT</span></div><h3>Ghost Message</h3><p>A notification-history app concept that explores how Android notification access can help users keep a local record of messages they receive.</p><div class="tags"><span class="tag">Android</span><span class="tag">Jetpack Compose</span><span class="tag">Privacy</span></div></article>
+    <article class="card"><div class="project-top"><div class="card-icon">🧪</div><span class="status">PRACTICE</span></div><h3>Cybersecurity Lab Practice</h3><p>Learning security concepts through controlled local exercises, understanding authentication risks, and practising responsibly on systems I own or have permission to test.</p><div class="tags"><span class="tag">Cybersecurity</span><span class="tag">Linux</span><span class="tag">Learning Lab</span></div></article>
+    <article class="card"><div class="project-top"><div class="card-icon">🌐</div><span class="status">NETWORKING PROJECT</span></div><h3>Tarogay Connect Research</h3><p>A practical investigation into affordable connectivity options, mobile network performance, and internet access challenges in a remote community.</p><div class="tags"><span class="tag">Networking</span><span class="tag">Connectivity</span><span class="tag">Research</span></div></article>
+  </div>
+</div></section>
+
+<section id="journey"><div class="wrap reveal">
+  <div class="kicker">04 / MY LEARNING JOURNEY</div><h2>Progress, one <span>step at a time.</span></h2>
+  <p class="lead">A snapshot of the areas I'm working through as I grow my technical foundation.</p>
+  <div class="timeline">
+    <div class="step"><h3>Build strong foundations</h3><p>Study computer systems, networking fundamentals, Linux, and command-line skills.</p></div>
+    <div class="step"><h3>Practise with tools</h3><p>Explore tools such as Nmap and Wireshark in authorised learning environments.</p></div>
+    <div class="step"><h3>Build and document projects</h3><p>Create small applications and lab exercises, record what I learn, and improve the results.</p></div>
+    <div class="step"><h3>Keep growing</h3><p>Develop deeper security knowledge and work towards real-world experience and opportunities.</p></div>
+  </div>
+</div></section>
+
+<section id="cv"><div class="wrap reveal">
+  <div class="kicker">05 / MY CV</div><h2>My <span>resume.</span></h2>
+  <p class="lead">View or download my Europass CV for my education, skills, and interests.</p>
+  <a class="btn primary" href="Ayaz-Khan-CV.pdf" target="_blank" rel="noopener">View my CV ↗</a>
+  <a class="btn secondary" href="Ayaz-Khan-CV.pdf" download style="margin-left:8px">Download PDF ↓</a>
+</div></section>
+
+<section id="contact"><div class="wrap reveal"><div class="contact">
+  <div class="kicker">06 / CONTACT</div><div class="contact-row"><div><h2>Let's connect<span>.</span></h2><p class="lead" style="margin-bottom:0">Have a project idea, learning opportunity, or want to talk technology? I'd be happy to connect.</p></div><a class="btn primary" href="mailto:ayaztajik2@gmail.com">Email me ↗</a></div>
+  <div style="display:grid;gap:12px;margin-top:25px;color:#c2d0e6">
+    <p>✉️ <a href="mailto:ayaztajik2@gmail.com">ayaztajik2@gmail.com</a></p>
+    <p>📞 <a href="tel:+923465201385">+92 346 5201385</a></p>
+    <p>📍 Swat, Khyber Pakhtunkhwa, Pakistan</p>
+  </div>
+</div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Ayaz Khan. Built with curiosity and code.</div></footer>
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('links');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+const words=['Cybersecurity Student','Future Security Professional','Technology Enthusiast','Aspiring Developer'];
+let wi=0,ci=0,del=false;const typed=document.getElementById('typed');
+function type(){const word=words[wi];typed.textContent=word.slice(0,ci);if(!del&&ci<word.length){ci++;setTimeout(type,85)}else if(!del){del=true;setTimeout(type,1300)}else if(ci>0){ci--;setTimeout(type,38)}else{del=false;wi=(wi+1)%words.length;setTimeout(type,300)}}type();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
